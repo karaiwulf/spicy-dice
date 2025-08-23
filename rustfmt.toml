@@ -1,0 +1,6 @@
+max_width = 79
+blank_lines_upper_bound = 0
+brace_style = "PreferSameLine"
+comment_width = 68
+fn_params_layout = "Compressed"
+tab_spaces = 2
