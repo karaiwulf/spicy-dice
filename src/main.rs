@@ -67,13 +67,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
       for _i in 0..args.num {
         v.push(roll(args.faces));
       }
-      if args.sum {
-        if args.verbose {
-          v.iter().for_each(|r| println!("Rolled: {r}"));
-        }
-        println!("Result: {}", v.iter().sum::<u64>());
-      } else {
+      if args.verbose || !args.sum {
         v.iter().for_each(|r| println!("Rolled: {r}"));
+      }
+      if args.sum {
+        println!("Result: {}", v.iter().sum::<u64>());
       }
     }
   }
